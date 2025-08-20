@@ -1,7 +1,47 @@
-.DS_Store
+# Python bytecode
+__pycache__/
 *.pyc
-*.egg-info
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+env/
+venv/
+*.bak
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
-tags
-node_modules
-__pycache__
+*.swo
+*.csv (if you have temp CSVs)
+
+# Node.js (if using JS)
+node_modules/
+npm-debug.log
+yarn.lock (unless you want to version it)
+
+# Built assets
+public/js/*.bundle.js
+public/css/*.bundle.css
+
+# Editor/IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Translations (if not customizing)
+*.mo
+*.pot
+
+# Tests/Coverage
+.coverage
+.pytest_cache/
+htmlcov/
